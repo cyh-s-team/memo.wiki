@@ -8,10 +8,10 @@
 
 # 前端系统架构
 
-1.登录模块
+1. 登录模块
 ![image](https://user-images.githubusercontent.com/82194042/169075486-461eb026-e19d-4cd0-ade5-ed3b6de814c9.png)
 
-2.日记模块
+1. 日记模块
 ![image](https://user-images.githubusercontent.com/82194042/169075711-df39273c-a893-49cd-9438-bd7ff77060c1.png)
 
 3.日记圈子模块
